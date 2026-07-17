@@ -47,4 +47,4 @@
 2. Run `example/test/typed_array_test.dart`.  
 3. Open an issue with platform, Flutter version, and snippet.  
 
-See [FAQ](faq.md).
+See [FAQ](https://github.com/NanCunChild/flutter_qjs_next/wiki/faq).

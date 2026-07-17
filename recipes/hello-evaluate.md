@@ -15,7 +15,7 @@ void main() {
 }
 ```
 
-In Flutter, put create/dispose on a `State` or service (see [Getting Started](../getting-started.md)).
+In Flutter, put create/dispose on a `State` or service (see [Getting Started](https://github.com/NanCunChild/flutter_qjs_next/wiki/getting-started)).
 
 ## Checklist
 

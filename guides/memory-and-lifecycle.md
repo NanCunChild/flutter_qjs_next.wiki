@@ -60,4 +60,4 @@ flutter test test/leak_and_stress_test.dart
 flutter test test/soak_stress_test.dart
 ```
 
-See [Testing & benchmarks](../testing-and-benchmarks.md).
+See [Testing & benchmarks](https://github.com/NanCunChild/flutter_qjs_next/wiki/testing-and-benchmarks).

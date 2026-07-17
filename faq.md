@@ -6,7 +6,7 @@ No. It uses `dart:ffi` and a native QuickJS library.
 
 ### Is this the same as flutter_js?
 
-It aims for a **compatible** API surface (`getJavascriptRuntime`, bridges, `JsEvalResult`) but always uses QuickJS and does not ship XHR. See [Migration](guides/migration-from-flutter-js.md).
+It aims for a **compatible** API surface (`getJavascriptRuntime`, bridges, `JsEvalResult`) but always uses QuickJS and does not ship XHR. See [Migration](https://github.com/NanCunChild/flutter_qjs_next/wiki/migration-from-flutter-js).
 
 ### Why is my `fetch` failing?
 
@@ -32,7 +32,7 @@ Yes — cast to `JSInvokable` and call **`free()`** when you own them (not the p
 
 ### Can I run untrusted user scripts safely?
 
-Only with careful limits and **no privileged bridges**. See [Security](guides/security.md). This is not a multi-tenant OS sandbox.
+Only with careful limits and **no privileged bridges**. See [Security](https://github.com/NanCunChild/flutter_qjs_next/wiki/security). This is not a multi-tenant OS sandbox.
 
 ### Why does `dart run` crash?
 

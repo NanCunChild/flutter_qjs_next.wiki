@@ -86,7 +86,7 @@ void runOnce() {
 | `timeout` | Interrupt after this many **ms** of wall-clock JS work (`null`/`0` = off) | off |
 | `memoryLimit` | Per-runtime QuickJS heap limit; `0` = unlimited; null/negative use default | **64 MiB** |
 
-Each call to `getJavascriptRuntime()` creates a **separate** QuickJS engine (own heap, channels, `ReceivePort`). Prefer one long-lived runtime or a [pool](api/engine-pool.md) over create-per-call.
+Each call to `getJavascriptRuntime()` creates a **separate** QuickJS engine (own heap, channels, `ReceivePort`). Prefer one long-lived runtime or a [pool](https://github.com/NanCunChild/flutter_qjs_next/wiki/engine-pool) over create-per-call.
 
 The heap limit is not a cap on the Flutter process or its RSS. Dart, Flutter,
 plugin/native allocations and all runtime overhead remain outside it. For
@@ -126,8 +126,8 @@ class _HomeState extends State<Home> {
 
 1. Create the runtime once (e.g. in `initState` or a service), not on every button press.  
 2. Call `dispose()` when the owner is disposed.  
-3. For Promises / `setTimeout`, see [Promises & event loop](api/promises-and-event-loop.md).  
-4. For Dart ↔ JS messages, see [Bridge](api/bridge.md).
+3. For Promises / `setTimeout`, see [Promises & event loop](https://github.com/NanCunChild/flutter_qjs_next/wiki/promises-and-event-loop).  
+4. For Dart ↔ JS messages, see [Bridge](https://github.com/NanCunChild/flutter_qjs_next/wiki/bridge).
 
 Full demo: `example/lib/main.dart` (async bridge, AJV screen, benchmarks button).
 
@@ -282,11 +282,11 @@ Use a **Flutter** project (not a pure Dart package without the Flutter plugin to
 
 | Goal | Doc |
 |------|-----|
-| Understand engine / jobs / isolation | [Concepts](concepts.md) |
-| Channel `sendMessage` / Dart handlers | [Bridge](api/bridge.md) |
-| Promises, `setTimeout`, `handlePromise` | [Promises & event loop](api/promises-and-event-loop.md) |
-| Untrusted scripts | [Security](guides/security.md) |
-| Copy-paste snippets | [Recipes](recipes/hello-evaluate.md) |
+| Understand engine / jobs / isolation | [Concepts](https://github.com/NanCunChild/flutter_qjs_next/wiki/concepts) |
+| Channel `sendMessage` / Dart handlers | [Bridge](https://github.com/NanCunChild/flutter_qjs_next/wiki/bridge) |
+| Promises, `setTimeout`, `handlePromise` | [Promises & event loop](https://github.com/NanCunChild/flutter_qjs_next/wiki/promises-and-event-loop) |
+| Untrusted scripts | [Security](https://github.com/NanCunChild/flutter_qjs_next/wiki/security) |
+| Copy-paste snippets | [Recipes](https://github.com/NanCunChild/flutter_qjs_next/wiki/hello-evaluate) |
 | Example UI | `cd example && flutter run` |
 
 ---
@@ -299,6 +299,6 @@ Use a **Flutter** project (not a pure Dart package without the Flutter plugin to
 | Tests fail to load native library | Run under `example/` with `flutter test`, not `dart test` alone on the plugin root without Flutter |
 | Compiler crash with `dart run …` | Switch to `flutter test` / `flutter run` |
 | Forgot `dispose()` | Leak of native heap and channel map entries — always dispose |
-| Promise never finishes | See [Troubleshooting](troubleshooting.md) and [Promises](api/promises-and-event-loop.md) |
+| Promise never finishes | See [Troubleshooting](https://github.com/NanCunChild/flutter_qjs_next/wiki/troubleshooting) and [Promises](https://github.com/NanCunChild/flutter_qjs_next/wiki/promises-and-event-loop) |
 
-More: [Troubleshooting](troubleshooting.md), [FAQ](faq.md).
+More: [Troubleshooting](https://github.com/NanCunChild/flutter_qjs_next/wiki/troubleshooting), [FAQ](https://github.com/NanCunChild/flutter_qjs_next/wiki/faq).

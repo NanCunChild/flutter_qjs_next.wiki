@@ -33,7 +33,7 @@ void Function(dynamic args) // setupBridge
 
 If the Dart function **returns a value**, it is marshalled back to the JS `sendMessage` call site (including `Future` → Promise when the marshalling path supports it). The example app uses async handlers that return data or `Future.error` for rejection.
 
-See recipe: [Async bridge + Promise](../recipes/async-bridge.md).
+See recipe: [Async bridge + Promise](https://github.com/NanCunChild/flutter_qjs_next/wiki/async-bridge).
 
 ## Deprecated: Dart → JS `sendMessage`
 
@@ -59,4 +59,4 @@ Do not put undisposed native handles only in these maps without cleanup.
 - Do not expose privileged host APIs on open channel names.  
 - Prefer structured validation of `args` before use.  
 
-More: [Security](../guides/security.md).
+More: [Security](https://github.com/NanCunChild/flutter_qjs_next/wiki/security).

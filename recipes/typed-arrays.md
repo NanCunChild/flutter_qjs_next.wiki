@@ -31,4 +31,4 @@ cd example
 flutter test test/typed_array_test.dart
 ```
 
-See [Types & marshalling](../api/types-and-marshalling.md).
+See [Types & marshalling](https://github.com/NanCunChild/flutter_qjs_next/wiki/types-and-marshalling).

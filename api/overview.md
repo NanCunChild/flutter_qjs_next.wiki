@@ -58,10 +58,10 @@ qjs.dispatch();
 
 ## Subpages
 
-1. [Runtime](runtime.md)  
-2. [Bridge](bridge.md)  
-3. [Types & marshalling](types-and-marshalling.md)  
-4. [Promises & event loop](promises-and-event-loop.md)  
-5. [Bytecode](bytecode.md)  
-6. [Engine pool](engine-pool.md)  
-7. [Logging](logging.md)  
+1. [Runtime](https://github.com/NanCunChild/flutter_qjs_next/wiki/runtime)  
+2. [Bridge](https://github.com/NanCunChild/flutter_qjs_next/wiki/bridge)  
+3. [Types & marshalling](https://github.com/NanCunChild/flutter_qjs_next/wiki/types-and-marshalling)  
+4. [Promises & event loop](https://github.com/NanCunChild/flutter_qjs_next/wiki/promises-and-event-loop)  
+5. [Bytecode](https://github.com/NanCunChild/flutter_qjs_next/wiki/bytecode)  
+6. [Engine pool](https://github.com/NanCunChild/flutter_qjs_next/wiki/engine-pool)  
+7. [Logging](https://github.com/NanCunChild/flutter_qjs_next/wiki/logging)  

@@ -52,8 +52,8 @@ Detection does **not** rely on hard-coded QuickJS class numeric IDs (constructor
 | `evaluateJson` | One stringify + decode; best for pure data |
 | TypedArray bulk | Orders-of-magnitude faster than per-element (see README bench table) |
 
-Recipe: [TypedArrays](../recipes/typed-arrays.md), [evaluateJson](../recipes/evaluate-json.md).  
-Guide: [Performance](../guides/performance.md).
+Recipe: [TypedArrays](https://github.com/NanCunChild/flutter_qjs_next/wiki/typed-arrays), [evaluateJson](https://github.com/NanCunChild/flutter_qjs_next/wiki/evaluate-json).  
+Guide: [Performance](https://github.com/NanCunChild/flutter_qjs_next/wiki/performance).
 
 ## Errors
 

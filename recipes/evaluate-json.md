@@ -23,4 +23,4 @@ js.dispose();
 - On exception, **throws** (unlike `evaluate` → `isError`).  
 - Use for analytics blobs, schema data, AJV-like output, etc.
 
-Compare speed: [Performance](../guides/performance.md).
+Compare speed: [Performance](https://github.com/NanCunChild/flutter_qjs_next/wiki/performance).

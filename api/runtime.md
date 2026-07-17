@@ -123,6 +123,6 @@ Listen on the engine’s `ReceivePort` and drain jobs. Closing the port (via `di
 
 ## Related
 
-- [Promises & event loop](promises-and-event-loop.md)  
-- [Bytecode](bytecode.md)  
-- [Engine pool](engine-pool.md)  
+- [Promises & event loop](https://github.com/NanCunChild/flutter_qjs_next/wiki/promises-and-event-loop)  
+- [Bytecode](https://github.com/NanCunChild/flutter_qjs_next/wiki/bytecode)  
+- [Engine pool](https://github.com/NanCunChild/flutter_qjs_next/wiki/engine-pool)  

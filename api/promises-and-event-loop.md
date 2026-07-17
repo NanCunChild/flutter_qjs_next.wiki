@@ -74,7 +74,7 @@ js.executePendingJob(); // if auto drain off or still pending
 final result = await js.handlePromise(pending);
 ```
 
-See [Async bridge recipe](../recipes/async-bridge.md) and `example/lib/main.dart`.
+See [Async bridge recipe](https://github.com/NanCunChild/flutter_qjs_next/wiki/async-bridge) and `example/lib/main.dart`.
 
 ## Unhandled rejections
 

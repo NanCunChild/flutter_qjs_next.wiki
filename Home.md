@@ -17,47 +17,47 @@ On push to `main`/`master` (paths under `docs/wiki/**`), CI runs `scripts/sync-w
 
 ## Start here
 
-1. **[Getting Started](getting-started.md)** — install, integrate, Flutter commands, minimal test  
-2. **[Concepts](concepts.md)** — one runtime, jobs, bridges, isolation  
-3. **[Security](guides/security.md)** — defaults for untrusted scripts  
+1. **[Getting Started](https://github.com/NanCunChild/flutter_qjs_next/wiki/getting-started)** — install, integrate, Flutter commands, minimal test  
+2. **[Concepts](https://github.com/NanCunChild/flutter_qjs_next/wiki/concepts)** — one runtime, jobs, bridges, isolation  
+3. **[Security](https://github.com/NanCunChild/flutter_qjs_next/wiki/security)** — defaults for untrusted scripts  
 
 ## Documentation map
 
 ### API
 
-- [Overview](api/overview.md)
-- [Runtime](api/runtime.md)
-- [Dart ↔ JS bridge](api/bridge.md)
-- [Types & marshalling](api/types-and-marshalling.md)
-- [Promises & event loop](api/promises-and-event-loop.md)
-- [Bytecode](api/bytecode.md)
-- [Engine pool](api/engine-pool.md)
-- [Logging](api/logging.md)
+- [Overview](https://github.com/NanCunChild/flutter_qjs_next/wiki/overview)
+- [Runtime](https://github.com/NanCunChild/flutter_qjs_next/wiki/runtime)
+- [Dart ↔ JS bridge](https://github.com/NanCunChild/flutter_qjs_next/wiki/bridge)
+- [Types & marshalling](https://github.com/NanCunChild/flutter_qjs_next/wiki/types-and-marshalling)
+- [Promises & event loop](https://github.com/NanCunChild/flutter_qjs_next/wiki/promises-and-event-loop)
+- [Bytecode](https://github.com/NanCunChild/flutter_qjs_next/wiki/bytecode)
+- [Engine pool](https://github.com/NanCunChild/flutter_qjs_next/wiki/engine-pool)
+- [Logging](https://github.com/NanCunChild/flutter_qjs_next/wiki/logging)
 
 ### Guides
 
-- [Security](guides/security.md)
-- [Performance](guides/performance.md)
-- [Memory & lifecycle](guides/memory-and-lifecycle.md)
-- [ES modules](guides/modules.md)
-- [Migration (flutter_js / older flutter_qjs)](guides/migration-from-flutter-js.md)
-- [Platforms](guides/platforms.md)
+- [Security](https://github.com/NanCunChild/flutter_qjs_next/wiki/security)
+- [Performance](https://github.com/NanCunChild/flutter_qjs_next/wiki/performance)
+- [Memory & lifecycle](https://github.com/NanCunChild/flutter_qjs_next/wiki/memory-and-lifecycle)
+- [ES modules](https://github.com/NanCunChild/flutter_qjs_next/wiki/modules)
+- [Migration (flutter_js / older flutter_qjs)](https://github.com/NanCunChild/flutter_qjs_next/wiki/migration-from-flutter-js)
+- [Platforms](https://github.com/NanCunChild/flutter_qjs_next/wiki/platforms)
 
 ### Recipes
 
-- [Hello evaluate](recipes/hello-evaluate.md)
-- [Async bridge + Promise](recipes/async-bridge.md)
-- [TypedArrays](recipes/typed-arrays.md)
-- [evaluateJson](recipes/evaluate-json.md)
-- [Multi-tenant pool](recipes/multi-tenant-pool.md)
-- [AJV validation](recipes/ajv-validation.md)
+- [Hello evaluate](https://github.com/NanCunChild/flutter_qjs_next/wiki/hello-evaluate)
+- [Async bridge + Promise](https://github.com/NanCunChild/flutter_qjs_next/wiki/async-bridge)
+- [TypedArrays](https://github.com/NanCunChild/flutter_qjs_next/wiki/typed-arrays)
+- [evaluateJson](https://github.com/NanCunChild/flutter_qjs_next/wiki/evaluate-json)
+- [Multi-tenant pool](https://github.com/NanCunChild/flutter_qjs_next/wiki/multi-tenant-pool)
+- [AJV validation](https://github.com/NanCunChild/flutter_qjs_next/wiki/ajv-validation)
 
 ### Other
 
-- [Architecture](architecture/overview.md)
-- [Testing & benchmarks](testing-and-benchmarks.md)
-- [Troubleshooting](troubleshooting.md)
-- [FAQ](faq.md)
+- [Architecture](https://github.com/NanCunChild/flutter_qjs_next/wiki/overview)
+- [Testing & benchmarks](https://github.com/NanCunChild/flutter_qjs_next/wiki/testing-and-benchmarks)
+- [Troubleshooting](https://github.com/NanCunChild/flutter_qjs_next/wiki/troubleshooting)
+- [FAQ](https://github.com/NanCunChild/flutter_qjs_next/wiki/faq)
 - [Changelog](https://github.com/NanCunChild/flutter_qjs_next/blob/main/CHANGELOG.md) (repo root)
 
 ## What this package is not

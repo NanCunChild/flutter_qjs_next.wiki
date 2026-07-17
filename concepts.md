@@ -1,6 +1,6 @@
 # Concepts
 
-Mental model for **flutter_qjs_next**. Read this after [Getting Started](getting-started.md).
+Mental model for **flutter_qjs_next**. Read this after [Getting Started](https://github.com/NanCunChild/flutter_qjs_next/wiki/getting-started).
 
 ## One runtime = one QuickJS engine
 
@@ -10,7 +10,7 @@ Mental model for **flutter_qjs_next**. Read this after [Getting Started](getting
 - Dart channel maps keyed by a **unique engine instance id**
 - A `ReceivePort` used for the JS job / event loop side
 
-Engines do **not** share `globalThis`. Create many only when you need isolation; otherwise reuse one runtime or use [`JsEnginePool`](api/engine-pool.md).
+Engines do **not** share `globalThis`. Create many only when you need isolation; otherwise reuse one runtime or use [`JsEnginePool`](https://github.com/NanCunChild/flutter_qjs_next/wiki/engine-pool).
 
 Engine ids look like:
 
@@ -47,7 +47,7 @@ When a runtime is constructed, `JavascriptRuntime.init()` installs:
 | `setTimeout` / `clearTimeout` | Schedule Dart `Timer`s; callbacks run through a **cached** invokable runner |
 | `sendMessage(channel, payload)` | Call Dart handlers registered with `onMessage` / `setupBridge` |
 
-These are reinstalled after [`reinitialize()`](api/runtime.md) (pool reset).
+These are reinstalled after [`reinitialize()`](https://github.com/NanCunChild/flutter_qjs_next/wiki/runtime) (pool reset).
 
 ## Evaluating code
 
@@ -58,7 +58,7 @@ These are reinstalled after [`reinitialize()`](api/runtime.md) (pool reset).
 | `evaluateJson` | Result is a JSON-serializable tree; **much faster** for large arrays/objects |
 | `compile` + `evaluateBytecode` | Precompile once, run bytecode many times |
 
-Results are wrapped in [`JsEvalResult`](api/overview.md): `stringResult`, `rawResult`, `isError`, `isPromise`.
+Results are wrapped in [`JsEvalResult`](https://github.com/NanCunChild/flutter_qjs_next/wiki/overview): `stringResult`, `rawResult`, `isError`, `isPromise`.
 
 ## Jobs, Promises, and the host loop
 
@@ -66,7 +66,7 @@ QuickJS Promise reactions and other microtasks sit on a **job queue**.
 
 - By default **`autoExecutePendingJobs` is `true`**: after `evaluate` / `evaluateJson` / `evaluateBytecode` / `callFunction`, the runtime drains pending jobs.
 - You can also call `executePendingJob()` / `executePendingJobs()` yourself.
-- Long-lived async (`setTimeout`, host Futures resolved back into JS) may need `dispatch()` and/or [`handlePromise`](api/promises-and-event-loop.md).
+- Long-lived async (`setTimeout`, host Futures resolved back into JS) may need `dispatch()` and/or [`handlePromise`](https://github.com/NanCunChild/flutter_qjs_next/wiki/promises-and-event-loop).
 
 Disabling auto-drain is useful when you want explicit control or minimal post-call work.
 
@@ -82,7 +82,7 @@ Marshalling converts:
 
 Deep object graphs via full `jsToDart` are convenient but slower; prefer `evaluateJson` when you only need data.
 
-Details: [Types & marshalling](api/types-and-marshalling.md).
+Details: [Types & marshalling](https://github.com/NanCunChild/flutter_qjs_next/wiki/types-and-marshalling).
 
 ## Bridges (host functions)
 
@@ -106,7 +106,7 @@ Treat channel names and payloads as **untrusted** if scripts are untrusted. Pref
 |----------|------|
 | Single long-lived runtime | One app feature, trusted or carefully gated scripts |
 | Multiple runtimes | Hard isolation between features/tenants |
-| [`JsEnginePool`](api/engine-pool.md) | Bounded concurrency; default **`resetOnRelease`** reinitializes between tenants |
+| [`JsEnginePool`](https://github.com/NanCunChild/flutter_qjs_next/wiki/engine-pool) | Bounded concurrency; default **`resetOnRelease`** reinitializes between tenants |
 
 ## Compatibility knobs
 
@@ -115,10 +115,10 @@ Treat channel names and payloads as **untrusted** if scripts are untrusted. Pref
 - Always uses QuickJS  
 - Does **not** install a built-in XHR/fetch polyfill  
 
-See [Migration](guides/migration-from-flutter-js.md).
+See [Migration](https://github.com/NanCunChild/flutter_qjs_next/wiki/migration-from-flutter-js).
 
 ## Next
 
-- [API overview](api/overview.md)  
-- [Security](guides/security.md)  
-- [Recipes](recipes/hello-evaluate.md)  
+- [API overview](https://github.com/NanCunChild/flutter_qjs_next/wiki/overview)  
+- [Security](https://github.com/NanCunChild/flutter_qjs_next/wiki/security)  
+- [Recipes](https://github.com/NanCunChild/flutter_qjs_next/wiki/hello-evaluate)  

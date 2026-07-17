@@ -71,5 +71,5 @@ If you skip `getJavascriptRuntime`, call `enableHandlePromises()` yourself when 
 - Keep `resetOnRelease: true` unless you fully wipe state yourself.  
 - Still dispose the **pool** at shutdown.  
 
-Recipe: [Multi-tenant pool](../recipes/multi-tenant-pool.md).  
+Recipe: [Multi-tenant pool](https://github.com/NanCunChild/flutter_qjs_next/wiki/multi-tenant-pool).  
 Soak patterns: `example/lib/soak_stress_runner.dart`.

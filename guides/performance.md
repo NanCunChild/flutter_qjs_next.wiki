@@ -82,5 +82,5 @@ measurements from different revisions remain separate.
 
 ## See also
 
-- [Memory & lifecycle](memory-and-lifecycle.md)  
-- [Testing & benchmarks](../testing-and-benchmarks.md)  
+- [Memory & lifecycle](https://github.com/NanCunChild/flutter_qjs_next/wiki/memory-and-lifecycle)  
+- [Testing & benchmarks](https://github.com/NanCunChild/flutter_qjs_next/wiki/testing-and-benchmarks)  

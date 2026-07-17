@@ -55,6 +55,6 @@
 
 ## Related docs
 
-- [Concepts](../concepts.md)  
-- [Runtime API](../api/runtime.md)  
-- [Security](../guides/security.md)  
+- [Concepts](https://github.com/NanCunChild/flutter_qjs_next/wiki/concepts)  
+- [Runtime API](https://github.com/NanCunChild/flutter_qjs_next/wiki/runtime)  
+- [Security](https://github.com/NanCunChild/flutter_qjs_next/wiki/security)  
