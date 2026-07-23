@@ -39,6 +39,7 @@ On push to `main`/`master` (paths under `docs/wiki/**`), CI runs `scripts/sync-w
 - [Security](https://github.com/NanCunChild/flutter_qjs_next/wiki/security)
 - [Performance](https://github.com/NanCunChild/flutter_qjs_next/wiki/performance)
 - [Memory & lifecycle](https://github.com/NanCunChild/flutter_qjs_next/wiki/memory-and-lifecycle)
+- [Soak RSS analysis](https://github.com/NanCunChild/flutter_qjs_next/wiki/soak-rss-analysis)
 - [ES modules](https://github.com/NanCunChild/flutter_qjs_next/wiki/modules)
 - [Migration (flutter_js / older flutter_qjs)](https://github.com/NanCunChild/flutter_qjs_next/wiki/migration-from-flutter-js)
 - [Platforms](https://github.com/NanCunChild/flutter_qjs_next/wiki/platforms)
