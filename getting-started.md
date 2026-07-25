@@ -286,6 +286,7 @@ Use a **Flutter** project (not a pure Dart package without the Flutter plugin to
 | Channel `sendMessage` / Dart handlers | [Bridge](https://github.com/NanCunChild/flutter_qjs_next/wiki/bridge) |
 | Promises, `setTimeout`, `handlePromise` | [Promises & event loop](https://github.com/NanCunChild/flutter_qjs_next/wiki/promises-and-event-loop) |
 | Untrusted scripts | [Security](https://github.com/NanCunChild/flutter_qjs_next/wiki/security) |
+| Multi-tenant / high-churn production posture | [Production checklist](https://github.com/NanCunChild/flutter_qjs_next/wiki/production-checklist) · [Multi-tenant pool](https://github.com/NanCunChild/flutter_qjs_next/wiki/multi-tenant-pool) |
 | Copy-paste snippets | [Recipes](https://github.com/NanCunChild/flutter_qjs_next/wiki/hello-evaluate) |
 | Example UI | `cd example && flutter run` |
 
