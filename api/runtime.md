@@ -30,7 +30,7 @@ QuickJsRuntime2({
 });
 ```
 
-Calls `init()` (channels, console, setTimeout).
+Calls `init()` (channels and the [Web APIs](https://github.com/NanCunChild/flutter_qjs_next/wiki/web-apis)).
 
 ### Memory-limit semantics
 
