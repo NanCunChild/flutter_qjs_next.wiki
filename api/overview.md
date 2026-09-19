@@ -18,6 +18,11 @@ import 'package:flutter_qjs_next/flutter_qjs.dart';
 | `JsEnginePool` / `JsEnginePoolConfig` | Bounded multi-engine pool |
 | `FlutterQjsLogger` | Logging for native/bridge diagnostics and JS `console` |
 | `HandlePromises` extension | `enableHandlePromises`, `handlePromise` |
+| `JsWebApis` / `JsWebModule` / `JsFetchOptions` | Which Web APIs a context gets, and `fetch`'s network policy ([Web APIs](https://github.com/NanCunChild/flutter_qjs_next/wiki/web-apis)) |
+| `JsModuleBundle` | An ES module graph compiled once, loaded without the module loader ([Bytecode](https://github.com/NanCunChild/flutter_qjs_next/wiki/bytecode#module-bundles)) |
+| `IsolateQjs` | QuickJS on a worker isolate (async API; `bundle:` / `moduleSources:` for imports) |
+| `readNativeHeapUsage()` / `trimNativeHeap()` | Process-wide C heap accounting and page release ([Memory & lifecycle](https://github.com/NanCunChild/flutter_qjs_next/wiki/memory-and-lifecycle#native-c-heap)) |
+| `readBridgeStats()` | Native bridge allocation / copy counters |
 
 ## `JsEvalResult`
 
@@ -65,3 +70,4 @@ qjs.dispatch();
 5. [Bytecode](https://github.com/NanCunChild/flutter_qjs_next/wiki/bytecode)  
 6. [Engine pool](https://github.com/NanCunChild/flutter_qjs_next/wiki/engine-pool)  
 7. [Logging](https://github.com/NanCunChild/flutter_qjs_next/wiki/logging)  
+8. [Web APIs](https://github.com/NanCunChild/flutter_qjs_next/wiki/web-apis)  

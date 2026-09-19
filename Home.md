@@ -55,6 +55,7 @@ On push to `main`/`master` (paths under `doc/wiki/**`), CI runs `scripts/sync-wi
 - [evaluateJson](https://github.com/NanCunChild/flutter_qjs_next/wiki/evaluate-json)
 - [Multi-tenant pool](https://github.com/NanCunChild/flutter_qjs_next/wiki/multi-tenant-pool)
 - [AJV validation](https://github.com/NanCunChild/flutter_qjs_next/wiki/ajv-validation)
+- [Choosing Web APIs](https://github.com/NanCunChild/flutter_qjs_next/wiki/choosing-web-apis)
 
 ### Other
 

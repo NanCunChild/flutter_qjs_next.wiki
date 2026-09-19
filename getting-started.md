@@ -56,6 +56,8 @@ That export gives you:
 - `JavascriptRuntime` / `QuickJsRuntime2`
 - `JsEvalResult`, `JsEnginePool`, `FlutterQjsLogger`
 - Promise helpers (`handlePromise`, …)
+- `JsWebApis` / `JsWebModule` / `JsFetchOptions` (Web APIs, see [Choosing Web APIs](https://github.com/NanCunChild/flutter_qjs_next/wiki/choosing-web-apis))
+- `JsModuleBundle`, `IsolateQjs`
 
 ---
 
