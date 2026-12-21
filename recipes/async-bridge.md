@@ -1,5 +1,7 @@
 # Recipe: Async bridge + Promise
 
+**English** · [简体中文](https://github.com/NanCunChild/flutter_qjs_next/wiki/async-bridge.zh-CN)
+
 ## Goal
 
 JS calls Dart via `sendMessage`, Dart returns async data, JS `await`s a Promise, Dart awaits the final value with `awaitPromise`.

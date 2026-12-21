@@ -1,5 +1,7 @@
 # Architecture overview
 
+**English** · [简体中文](https://github.com/NanCunChild/flutter_qjs_next/wiki/overview.zh-CN)
+
 ## Stack
 
 ```text

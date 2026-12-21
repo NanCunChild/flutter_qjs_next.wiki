@@ -1,5 +1,7 @@
 # FAQ
 
+**English** · [简体中文](https://github.com/NanCunChild/flutter_qjs_next/wiki/faq.zh-CN)
+
 ### Does this support Flutter Web?
 
 No. It uses `dart:ffi` and a native QuickJS library.

@@ -1,5 +1,7 @@
 # Production integration checklist
 
+**English** · [简体中文](https://github.com/NanCunChild/flutter_qjs_next/wiki/production-checklist.zh-CN)
+
 Use this before shipping multi-tenant or high-churn QuickJS work. Library micro-benchmarks are already strong; **production pain is usually process RSS, UI jank, and misuse** — not us/op on tiny expressions.
 
 See also: [Performance](https://github.com/NanCunChild/flutter_qjs_next/wiki/performance) · [Memory & lifecycle](https://github.com/NanCunChild/flutter_qjs_next/wiki/memory-and-lifecycle) · [Soak RSS analysis](https://github.com/NanCunChild/flutter_qjs_next/wiki/soak-rss-analysis) · [Multi-tenant pool](https://github.com/NanCunChild/flutter_qjs_next/wiki/multi-tenant-pool)

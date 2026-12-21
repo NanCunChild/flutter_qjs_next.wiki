@@ -1,5 +1,7 @@
 # Memory & lifecycle
 
+**English** · [简体中文](https://github.com/NanCunChild/flutter_qjs_next/wiki/memory-and-lifecycle.zh-CN)
+
 ## Memory limits
 
 Default: **`kDefaultJsMemoryLimit` = 64 MiB** per QuickJS engine.

@@ -1,5 +1,7 @@
 # Engine pool
 
+**English** · [简体中文](https://github.com/NanCunChild/flutter_qjs_next/wiki/engine-pool.zh-CN)
+
 `JsRuntimePool` bounds how many `JsRuntime` instances exist and hands them out for short jobs.
 
 ## Config

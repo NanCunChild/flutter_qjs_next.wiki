@@ -1,5 +1,7 @@
 # Bytecode
 
+**English** · [简体中文](https://github.com/NanCunChild/flutter_qjs_next/wiki/bytecode.zh-CN)
+
 QuickJS can compile source to bytecode and evaluate it later.
 
 ## Compile

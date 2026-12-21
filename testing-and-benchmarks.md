@@ -1,5 +1,7 @@
 # Testing & benchmarks
 
+**English** · [简体中文](https://github.com/NanCunChild/flutter_qjs_next/wiki/testing-and-benchmarks.zh-CN)
+
 All paths below assume the **example** Flutter app (plugin consumer).
 
 ```bash

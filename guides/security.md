@@ -1,5 +1,7 @@
 # Security
 
+**English** · [简体中文](https://github.com/NanCunChild/flutter_qjs_next/wiki/security.zh-CN)
+
 QuickJS is a full language runtime. **flutter_qjs_next is not a complete sandbox.** You are responsible for capability control, resource limits, and what host APIs you expose.
 
 ## Threat model (typical)

@@ -1,5 +1,7 @@
 # Recipe: AJV validation
 
+**English** · [简体中文](https://github.com/NanCunChild/flutter_qjs_next/wiki/ajv-validation.zh-CN)
+
 ## Goal
 
 Load a large JS library (AJV) into a runtime and validate form-like data.

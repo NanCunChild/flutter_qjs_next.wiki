@@ -1,5 +1,7 @@
 # Dart ↔ JS Bridge
 
+**English** · [简体中文](https://github.com/NanCunChild/flutter_qjs_next/wiki/bridge.zh-CN)
+
 ## Register a Dart Handler
 
 ```dart

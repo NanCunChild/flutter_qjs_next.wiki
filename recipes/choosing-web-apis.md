@@ -1,5 +1,7 @@
 # Recipe: choosing Web APIs
 
+**English** · [简体中文](https://github.com/NanCunChild/flutter_qjs_next/wiki/choosing-web-apis.zh-CN)
+
 ## Goal
 
 Give a context the Web APIs its scripts use and nothing else. Reference

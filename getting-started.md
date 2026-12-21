@@ -1,5 +1,7 @@
 # Getting Started
 
+**English** · [简体中文](https://github.com/NanCunChild/flutter_qjs_next/wiki/getting-started.zh-CN)
+
 Integrate **flutter_qjs_next** into a Flutter app, run a one-liner eval, then verify with a minimal test.
 
 **Requirements**

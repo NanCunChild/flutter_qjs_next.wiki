@@ -1,5 +1,7 @@
 # Logging
 
+**English** · [简体中文](https://github.com/NanCunChild/flutter_qjs_next/wiki/logging.zh-CN)
+
 ## `JsLogger`
 
 ```dart

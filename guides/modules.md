@@ -1,5 +1,7 @@
 # ES modules
 
+**English** · [简体中文](https://github.com/NanCunChild/flutter_qjs_next/wiki/modules.zh-CN)
+
 Module loading is available on **`QuickJsRuntime`** via `moduleHandler`.
 
 ```dart

@@ -1,5 +1,7 @@
 # Concepts
 
+**English** · [简体中文](https://github.com/NanCunChild/flutter_qjs_next/wiki/concepts.zh-CN)
+
 Mental model for **flutter_qjs_next**. Read this after [Getting Started](https://github.com/NanCunChild/flutter_qjs_next/wiki/getting-started).
 
 ## One runtime = one QuickJS engine

@@ -1,5 +1,7 @@
 # Troubleshooting
 
+**English** · [简体中文](https://github.com/NanCunChild/flutter_qjs_next/wiki/troubleshooting.zh-CN)
+
 ## Build / load
 
 | Symptom | Likely cause | Fix |

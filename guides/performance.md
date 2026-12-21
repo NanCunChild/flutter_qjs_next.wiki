@@ -1,5 +1,7 @@
 # Performance
 
+**English** · [简体中文](https://github.com/NanCunChild/flutter_qjs_next/wiki/performance.zh-CN)
+
 Production issues are often **process RSS, UI jank, and integration misuse** rather than us/op on small expressions. Ship with the [Production integration checklist](https://github.com/NanCunChild/flutter_qjs_next/wiki/production-checklist).
 
 ## Prefer reuse

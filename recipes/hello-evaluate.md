@@ -1,5 +1,7 @@
 # Recipe: Hello eval
 
+**English** · [简体中文](https://github.com/NanCunChild/flutter_qjs_next/wiki/hello-evaluate.zh-CN)
+
 ## Goal
 
 Run one expression and read the result.

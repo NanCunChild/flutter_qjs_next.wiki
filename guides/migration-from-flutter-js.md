@@ -1,5 +1,7 @@
 # Migration from `flutter_js` / Older `flutter_qjs`
 
+**English** · [简体中文](https://github.com/NanCunChild/flutter_qjs_next/wiki/migration-from-flutter-js.zh-CN)
+
 > Upgrading from `flutter_qjs_next` **1.x** to **2.0.0**? See the dedicated
 > **[Migration Guide: 1.x to 2.0.0](https://github.com/NanCunChild/flutter_qjs_next/wiki/migration-1-x-to-2-0)** for the full list
 > of removed entrypoints, renamed symbols, and breaking changes.

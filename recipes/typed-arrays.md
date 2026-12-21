@@ -1,5 +1,7 @@
 # Recipe: TypedArrays
 
+**English** · [简体中文](https://github.com/NanCunChild/flutter_qjs_next/wiki/typed-arrays.zh-CN)
+
 ## Goal
 
 Move binary data without per-element marshalling.

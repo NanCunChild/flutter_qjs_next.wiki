@@ -1,5 +1,7 @@
 # Platforms
 
+**English** · [简体中文](https://github.com/NanCunChild/flutter_qjs_next/wiki/platforms.zh-CN)
+
 ## Supported
 
 | Platform | Plugin tree |
