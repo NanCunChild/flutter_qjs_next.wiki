@@ -7,7 +7,8 @@ Flutter / Dart bindings for [QuickJS](https://github.com/bellard/quickjs) via `d
 | **Engine** | QuickJS **2026-06-04** (embedded) |
 | **Platforms** | Android, iOS, macOS, Linux, Windows |
 | **Not supported** | Web (native FFI only) |
-| **API style** | Compatible with [flutter_js](https://github.com/abner/flutter_js) (`JavascriptRuntime`, `getJavascriptRuntime()`) |
+| **Public entrypoint** | `package:flutter_qjs_next/flutter_qjs_next.dart` (`createJsRuntime`, `QuickJsRuntime`, `JsIsolateRuntime`, `JsRuntimePool`) + optional `diagnostics.dart` |
+| **Legacy shim** | `package:flutter_qjs_next/flutter_qjs.dart` (deprecated 1.6.x / [flutter_js](https://github.com/abner/flutter_js) compatibility layer, removed in 2.0.0) |
 | **Package** | `flutter_qjs_next` |
 
 This tree under `doc/wiki/` is the **source of truth** for the project wiki.  
@@ -20,7 +21,7 @@ On push to `main`/`master` (paths under `doc/wiki/**`), CI runs `scripts/sync-wi
 1. **[Getting Started](https://github.com/NanCunChild/flutter_qjs_next/wiki/getting-started)** — install, integrate, Flutter commands, minimal test  
 2. **[Concepts](https://github.com/NanCunChild/flutter_qjs_next/wiki/concepts)** — one runtime, jobs, bridges, isolation  
 3. **[Security](https://github.com/NanCunChild/flutter_qjs_next/wiki/security)** — defaults for untrusted scripts  
-4. **[Production checklist](https://github.com/NanCunChild/flutter_qjs_next/wiki/production-checklist)** — multi-tenant pool, evaluate paths, RSS  
+4. **[Production checklist](https://github.com/NanCunChild/flutter_qjs_next/wiki/production-checklist)** — multi-tenant pool, eval paths, RSS  
 
 ## Documentation map
 
@@ -40,19 +41,19 @@ On push to `main`/`master` (paths under `doc/wiki/**`), CI runs `scripts/sync-wi
 
 - [Security](https://github.com/NanCunChild/flutter_qjs_next/wiki/security)
 - [Performance](https://github.com/NanCunChild/flutter_qjs_next/wiki/performance)
-- [**Production integration checklist**](https://github.com/NanCunChild/flutter_qjs_next/wiki/production-checklist) — pool / soft / evaluateJson / TypedArray / RSS
+- [**Production integration checklist**](https://github.com/NanCunChild/flutter_qjs_next/wiki/production-checklist) — pool / soft / evalJson / TypedArray / RSS
 - [Memory & lifecycle](https://github.com/NanCunChild/flutter_qjs_next/wiki/memory-and-lifecycle)
 - [Soak RSS analysis](https://github.com/NanCunChild/flutter_qjs_next/wiki/soak-rss-analysis)
 - [ES modules](https://github.com/NanCunChild/flutter_qjs_next/wiki/modules)
-- [Migration (flutter_js / older flutter_qjs)](https://github.com/NanCunChild/flutter_qjs_next/wiki/migration-from-flutter-js)
+- [Migration (1.6.x → 1.7.0 / flutter_js)](https://github.com/NanCunChild/flutter_qjs_next/wiki/migration-from-flutter-js)
 - [Platforms](https://github.com/NanCunChild/flutter_qjs_next/wiki/platforms)
 
 ### Recipes
 
-- [Hello evaluate](https://github.com/NanCunChild/flutter_qjs_next/wiki/hello-evaluate)
+- [Hello eval](https://github.com/NanCunChild/flutter_qjs_next/wiki/hello-evaluate)
 - [Async bridge + Promise](https://github.com/NanCunChild/flutter_qjs_next/wiki/async-bridge)
 - [TypedArrays](https://github.com/NanCunChild/flutter_qjs_next/wiki/typed-arrays)
-- [evaluateJson](https://github.com/NanCunChild/flutter_qjs_next/wiki/evaluate-json)
+- [evalJson](https://github.com/NanCunChild/flutter_qjs_next/wiki/evaluate-json)
 - [Multi-tenant pool](https://github.com/NanCunChild/flutter_qjs_next/wiki/multi-tenant-pool)
 - [AJV validation](https://github.com/NanCunChild/flutter_qjs_next/wiki/ajv-validation)
 - [Choosing Web APIs](https://github.com/NanCunChild/flutter_qjs_next/wiki/choosing-web-apis)
@@ -70,7 +71,7 @@ On push to `main`/`master` (paths under `doc/wiki/**`), CI runs `scripts/sync-wi
 - A browser or a complete Web API surface (no DOM, no `WebAssembly`, no XHR)  
 - A WinterTC-conformant runtime — see [Web APIs](https://github.com/NanCunChild/flutter_qjs_next/wiki/web-apis) for the subset that is installed  
 - JavaScriptCore on Android (always QuickJS)  
-- Networked by default: `fetch` exists only when you pass `JsFetchOptions` (`xhr: true` is still ignored)  
+- Networked by default: `fetch` exists only when you pass `JsFetchOptions`  
 - A security sandbox by itself — you must set limits and control bridges  
 
 ## Links
